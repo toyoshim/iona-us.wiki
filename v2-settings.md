@@ -2,10 +2,10 @@
 ## Overall Structure
 ```c
 struct flash_data {
-  uint8_t magic[4];         // { 'I', 'O', 'N', 'C' }
-  uint8_t version;          // 1
-  uint8_t padding[3];       // { 0, 0, 0 }
-  uint8_t setting[8][127];  // Holds 8 settings of 127B data
+  uint8_t magic[4];    // { 'I', 'O', 'N', 'C' }
+  uint8_t version;     // 1
+  uint8_t padding[5];
+  struct setting[6];   // Holds 6 settings of 169B data
 };
 ```
 
@@ -14,8 +14,8 @@ struct flash_data {
 struct setting {
   uint8_t core[3];
   uint8_t analog_map[12];
-  uint8_t digital_map[96];
-  uint8_t rapid_fire[16];
+  uint8_t digital_map[128];
+  uint8_t rapid_fire[26];
 };
 ```
 
@@ -118,15 +118,15 @@ struct analog_map {
 };
 ```
 Player 1 and 2 can handle 6 analog inputs for each.
-Following assignment is an example for an Xbox controller, but actual assignment may depend on each controller.
+Following assignment is an example for a PS controller, and actual assignment may depend on each controller.
 |Index|Assignment|
 |-|-|
-|0|Left Stick X|
-|1|Left Stick Y|
-|2|Right Stick X|
-|3|Right Stick Y|
-|4|Left Trigger|
-|5|Right Trigger|
+|0|Left Stick Axis X|
+|1|Left Stick Axis Y|
+|2|Right Stick Axis X|
+|3|Right Stick Axis Y|
+|4|L2 Trigger|
+|5|R2 Trigger|
 
 ### Map
 ```
@@ -150,5 +150,92 @@ Following assignment is an example for an Xbox controller, but actual assignment
 Index for each type is limited in a range from 0 to declared maximum counts - 1.
 If the analog input is assigned to the digital lever, index 0 is used for X, and index 1 is used for Y.
 
-## Digital Map
-## Rapid Fire
+## Digital Map Setting
+### Structure
+```
+struct analog_map {
+  struct jvs_data p1_map[16];
+  struct jvs_data p2_map[16];
+};
+```
+Player 1 and 2 can handle 16 digital inputs for each.
+Following assignment is an example for a PS controller, and actual assignment may depend on each controller.
+|Index|Assignment|
+|-|-|
+|0|Up|
+|1|Down|
+|2|Left|
+|3|Right|
+|4|△|
+|5|○|
+|6|×|
+|7|□|
+|8|R3|
+|9|L3|
+|10|OPTIONS|
+|11|SHARE|
+|12|R2|
+|13|L2|
+|14|R1|
+|15|L1|
+
+### Map
+```
+struct jvs_data {
+  uint8_t data[4];
+};
+```
+Each button can be mapped to any bit of the JVS raw switch table.
+The standard table follows. The table depends on JVS title, and you can find other tables [here](https://github.com/toyoshim/iona/wiki/Compatibility-Information).
+Multiple bits can be assigned.
+
+```
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+| Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+|     +0 (1P) |Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
+|     +1 (1P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
+|     +2 (2P) |Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
+|     +3 (2P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+```
+
+## Rapid Fire Setting
+### Structure
+```
+struct rapid_fire {
+  uint8_t 1p_map[6];
+  uint8_t 2p_map[6];
+  struct {
+    uint8_t pattern;
+    uint8_t width;
+  } sequence[7];
+};
+```
+
+### Map
+```
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+| Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+|          +0 |  Button 1 Sequence No.|  Button 2 Sequence No.|
+|          +1 |  Button 3 Sequence No.|  Button 4 Sequence No.|
+|          +2 |  Button 5 Sequence No.|  Button 6 Sequence No.|
+|          +3 |  Button 7 Sequence No.|  Button 8 Sequence No.|
+|          +4 |  Button 9 Sequence No.| Button 10 Sequence No.|
+|          +5 | Button 11 Sequence No.| Button 12 Sequence No.|
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+```
+
+### Sequence
+Sequence No. 0 is mapped to a special sequence, no rapid fire.
+Other sequence from No. 1 to No. 7 are defined in the following struct.
+```
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+| Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+| +0 (Pattern)| SQ7 | SQ6 | SQ5 | SQ4 | SQ3 | SQ2 | SQ1 | SQ0 |
+| +1 (Width)  |            (reserved) |    Pattern Length - 1 |
++-------------+-----+-----+-----+-----+-----+-----+-----+-----+
+```
+Each button input will be masked with SQ0 in the first frame, SQ1 in the next frame, and so on, then the pattern constructs a loop within the specified pattern length. For instance, if `Pattern Length - 1` is N, the next to SQN will be SQ0.
