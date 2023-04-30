@@ -133,7 +133,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|       Assignment Type |      Assignment Index |
+|       Assignment Type | Pol.| Assignment Index|
 +-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 #### Assignment Type
@@ -145,6 +145,12 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |3|Rotary Input|
 |4|Screen Position Input|
 |5-7|(reserved)|
+
+#### Pol.
+|Value(1-bit)|Polarity|
+|-|-|
+|0|Same|
+|1|Reversed|
 
 #### Assignment Index
 Index for each type is limited in a range from 0 to declared maximum counts - 1.
