@@ -39,7 +39,7 @@ struct setting {
 |2|`namco ltd.;NA-JV;Ver4.00;JPN,Multipurpose.,MP07-IONA-US,v2.00`|
 |3-7|(reserved)|
 
-### Analog Input #
+### Analog Input \#
 |Value (3bit)|Analog Input Count(s)|
 |-|-|
 |0|N/A|
@@ -56,14 +56,14 @@ struct setting {
 |1|16-bits|
 |2-3|(reserved)|
 
-### Rotary Input #
+### Rotary Input \#
 |Value (3bit)|Rotary Input Count(s)|
 |-|-|
 |0|N/A|
 |1|2 inputs|
 |2-7|(reserved)|
 
-### Screen Pos. #
+### Screen Pos. \#
 |Value (3bit)|Screen Position Input Count(s)|
 |-|-|
 |0|N/A|
@@ -78,7 +78,7 @@ struct setting {
 |1|16-bits|
 |2-3|(reserved)|
 
-### A.Out #
+### A.Out \#
 |Value (2bit)|Analog Output Count(s) - dummy|
 |-|-|
 |0|N/A|
