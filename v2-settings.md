@@ -159,7 +159,7 @@ If the analog input is assigned to the digital lever, index 0 is used for X, and
 ## Digital Map Setting
 ### Structure
 ```
-struct analog_map {
+struct digital_map {
   struct jvs_data p1_map[16];
   struct jvs_data p2_map[16];
 };
