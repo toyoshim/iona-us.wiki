@@ -166,18 +166,18 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |1|Down|
 |2|Left|
 |3|Right|
-|4|△|
-|5|○|
-|6|×|
-|7|□|
-|8|R3|
+|4|□|
+|5|×|
+|6|○|
+|7|△|
+|8|L1|
+|9|R1|
+|10|L2|
+|11|R2|
+|12|SHARE|
+|13|OPTION|
 |9|L3|
-|10|OPTIONS|
-|11|SHARE|
-|12|R2|
-|13|L2|
-|14|R1|
-|15|L1|
+|8|R3|
 
 ### Map
 ```
