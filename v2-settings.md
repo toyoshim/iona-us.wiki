@@ -182,8 +182,8 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |11|R2|
 |12|SHARE|
 |13|OPTION|
-|9|L3|
-|8|R3|
+|14|L3|
+|15|R3|
 
 ### Map
 ```
