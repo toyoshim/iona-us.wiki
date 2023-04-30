@@ -149,3 +149,6 @@ Following assignment is an example for an Xbox controller, but actual assignment
 #### Assignment Index
 Index for each type is limited in a range from 0 to declared maximum counts - 1.
 If the analog input is assigned to the digital lever, index 0 is used for X, and index 1 is used for Y.
+
+## Digital Map
+## Rapid Fire
