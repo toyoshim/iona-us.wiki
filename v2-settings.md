@@ -10,3 +10,21 @@ struct flash_data {
   } settings[8];       // Holds 8 settings
 };
 ```
+
+## Setting Structure
+```c
+struct setting {
+  struct core {
+    // 3B
+  };
+  struct analog_map {
+    // 12B
+  };
+  struct digital_map {
+    // 96B
+  };
+  struct rapid_fire {
+    // 16B
+  };
+};
+```
