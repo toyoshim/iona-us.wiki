@@ -108,3 +108,44 @@ struct setting {
 |Value (1bit)|Reserved|
 |-|-|
 |0-1|(reserved)|
+
+## Analog Map Setting
+### Structure
+```
+struct analog_map {
+  uint8_t p1_map[6];
+  uint8_t p2_map[6];
+};
+```
+Player 1 and 2 can handle 6 analog inputs for each.
+Following assignment is an example for an Xbox controller, but actual assignment may depend on each controller.
+|Index|Assignment|
+|-|-|
+|0|Left Stick X|
+|1|Left Stick Y|
+|2|Right Stick X|
+|3|Right Stick Y|
+|4|Left Trigger|
+|5|Right Trigger|
+
+### Map
+```
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|       Assignment Type |      Assignment Index |
++-----+-----+-----+-----+-----+-----+-----+-----+
+```
+#### Assignment Type
+|Value(4-bits)|Assignment Type|
+|-|-|
+|0|No Assignment|
+|1|Digital X/Y Lever|
+|2|Analog Input|
+|3|Rotary Input|
+|4|Screen Position Input|
+|5-7|(reserved)|
+
+#### Assignment Index
+Index for each type is limited in a range from 0 to declared maximum counts - 1.
+If the analog input is assigned to the digital lever, index 0 is used for X, and index 1 is used for Y.
