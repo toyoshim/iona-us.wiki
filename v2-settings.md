@@ -154,7 +154,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 
 #### Assignment Index
 Index for each type is limited in a range from 0 to declared maximum counts - 1.
-If the analog input is assigned to the digital lever, index 0 is used for X, and index 1 is used for Y.
+If the analog input is assigned to the digital lever, index 0 is used for P1 X, 1 is for P1 Y, 2 is for P2 X, 3 is for P2 Y.
 
 ## Digital Map Setting
 ### Structure
