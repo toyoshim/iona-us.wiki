@@ -1,4 +1,4 @@
-# User Data Structure for IONA v2 firmware (Plan)
+# User Data Structure for IONA v2 firmware
 ## Overall Structure
 ```c
 struct flash_data {
@@ -154,7 +154,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 
 #### Assignment Index
 Index for each type is limited in a range from 0 to declared maximum counts - 1.
-If the analog input is assigned to the digital lever, index 0 is used for P1 X, 1 is for P1 Y, 2 is for P2 X, 3 is for P2 Y.
+If the analog input is assigned to the digital lever, index 0 and 1 are used for X and Y for the player, and 2 and 3 are used for X and Y for the other player.
 
 ## Digital Map Setting
 ### Structure
