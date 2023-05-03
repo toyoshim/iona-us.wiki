@@ -144,7 +144,7 @@ Following assignment is an example for a PS controller, and actual assignment ma
 |2|Analog Input|
 |3|Rotary Input|
 |4|Screen Position Input|
-|5-7|(reserved)|
+|5-15|(reserved)|
 
 #### Pol.
 |Value(1-bit)|Polarity|
