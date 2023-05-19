@@ -1,5 +1,3 @@
-# Guncon 3 Button Mapping
-
 |IONA Internal|Guncon 3|Standard PS|
 --------------|--------|-----------|
 | Button 0    | A1     | □         |
