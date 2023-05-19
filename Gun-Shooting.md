@@ -2,8 +2,8 @@
 |-------------|----------------|-------------|
 | P1 Up       | -              | Select Up   |
 | P1 Down     | -              | Select Down |
-| P1 Button 3 | P1 Start       | -           |
-| P1 Button 4 | P1 Coin        | Coin        |
+| P1 Start    | P1 Start       | -           |
+| P1 Coin     | P1 Coin        | Coin        |
 | P1 Button 5 | -              | P1 Start    |
 | P1 Button 6 | -              | P2 Start    |
 | P1 Button 7 | -              | P1 Trigger  |
