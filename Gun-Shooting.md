@@ -26,4 +26,4 @@
 [1]
 - The House of the Dead 2
 - Lupin the 3rd - the shooting
-- Dead Crimson OX
+- Death Crimson OX
