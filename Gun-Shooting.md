@@ -3,12 +3,13 @@
 | P1 Up       | -              | Select Up   |
 | P1 Down     | -              | Select Down |
 | P1 Start    | P1 Start       | -           |
-| P1 Coin     | P1 Coin        | Coin        |
+| P1 Coin     | P1 Coin        |             |
 | P1 Button 1 | P1 Trigger     | Enter       |
 | P1 Button 3 | -              | P1 Start    |
 | P1 Button 4 | -              | P2 Start    |
 | P1 Button 5 | -              | P1 Trigger  |
 | P1 Button 6 | -              | P2 Trigger  |
+| P1 Button 8 | -              | Coin        |
 | Analog 0    | P1 X           |             |
 | Analog 1    | P1 Y           |             |
 | P2 Start    | P2 Start       |             |
