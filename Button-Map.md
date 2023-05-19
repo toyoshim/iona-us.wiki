@@ -12,8 +12,8 @@
 | Button 9    | -      | Option|
 | Button 10   | -      | L3    |
 | Button 11   | -      | R3    |
-| Analog 0    | Scr.X  | LX    |
-| Analog 1    | Scr.Y  | LY    |
+| Analog 0    | X      | LX    |
+| Analog 1    | Y      | LY    |
 | Analog 2    | AX     | RX    |
 | Analog 3    | AY     | RY    |
 | Analog 4    | BX     | LT    |
