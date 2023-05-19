@@ -1,15 +1,26 @@
-|IONA Internal|naomi titles [1]|
-|-------------|----------------|
-| P1 Button 3 | P1 Start       |
-| P1 Button 4 | P1 Coin        |
-| P1 Button 9 | P1 Trigger     |
-| Analog 0    | P1 X           |
-| Analog 1    | P1 Y           |
-| P2 Button 3 | P2 Start       |
-| P2 Button 4 | P2 Coin        |
-| P2 Button 9 | P2 Trigger     |
-| Analog 2    | P2 X           |
-| Analog 3    | P2 Y           |
+|IONA Internal|naomi titles [1]|Ninja Assault|
+|-------------|----------------|-------------|
+| P1 Up       | -              | Select Up   |
+| P1 Down     | -              | Select Down |
+| P1 Button 3 | P1 Start       | -           |
+| P1 Button 4 | P1 Coin        | Coin        |
+| P1 Button 5 | -              | P1 Start    |
+| P1 Button 6 | -              | P2 Start    |
+| P1 Button 7 | -              | P1 Trigger  |
+| P1 Button 8 | -              | P2 Trigger  |
+| P1 Button 9 | P1 Trigger     | Enter       |
+| Analog 0    | P1 X           |             |
+| Analog 1    | P1 Y           |             |
+| P2 Button 3 | P2 Start       |             |
+| P2 Button 4 | P2 Coin        |             |
+| P2 Button 9 | P2 Trigger     |             |
+| Analog 2    | P2 X           |             |
+| Analog 3    | P2 Y           |             |
+| Screen 1 X  | -              | P1 X        |
+| Screen 1 Y  | -              | P1 Y        |
+| Screen 2 X  | -              | P2 X        |
+| Screen 2 Y  | -              | P2 Y        |
+
 
 [1]
 - The House of The Dead 2
