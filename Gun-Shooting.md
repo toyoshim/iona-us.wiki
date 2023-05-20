@@ -18,8 +18,8 @@
 | P2 Button 1 | P2 Trigger     | -           | -           |
 | Analog 2    | P2 X           | -           | -           |
 | Analog 3    | P2 Y           | -           | -           |
-| Screen 1 X  | -              | P1 X        | -           |
-| Screen 1 Y  | -              | P1 Y        | -           |
+| Screen 1 X  | -              | P1 X        | X           |
+| Screen 1 Y  | -              | P1 Y        | Y           |
 | Screen 2 X  | -              | P2 X        | -           |
 | Screen 2 Y  | -              | P2 Y        | -           |
 
