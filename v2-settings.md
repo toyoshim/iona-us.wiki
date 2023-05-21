@@ -242,7 +242,8 @@ Other sequence from No. 1 to No. 7 are defined in the following struct.
 | Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
 +-------------+-----+-----+-----+-----+-----+-----+-----+-----+
 | +0 (Pattern)| SQ7 | SQ6 | SQ5 | SQ4 | SQ3 | SQ2 | SQ1 | SQ0 |
-| +1 (Width)  |                  (reserved) |Pattern Length-1 |
+| +1 (Width)  | Inv |            (reserved) |Pattern Length-1 |
 +-------------+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 Each button input will be masked with SQ0 in the first frame, SQ1 in the next frame, and so on, then the pattern constructs a loop within the specified pattern length. For instance, if `Pattern Length - 1` is N, the next to SQN will be SQ0.
+If Inv is set to 1, the final button state will be inverted. E.g. SQ[7:0] == 0 results in the button is always virtually pressed.
