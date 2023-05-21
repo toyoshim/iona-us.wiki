@@ -37,7 +37,8 @@ struct setting {
 |0|`SEGA ENTERPRISES,LTD.compat;MP07-IONA-US;ver2.00`|
 |1|`namco ltd.;JYU-PCB;compat Ver2.00;MP07-IONA-US,2Coins 2Guns`|
 |2|`namco ltd.;NA-JV;Ver4.00;JPN,Multipurpose.,MP07-IONA-US,v2.00`|
-|3-7|(reserved)|
+|3|`namco ltd.;TSS-I/O;Ver2.02;JPN,GUN-EXTENTION,MP07-IONA-US,v2.00`|
+|4-7|(reserved)|
 
 ### Analog Input \#
 |Value (3bit)|Analog Input Count(s)|
