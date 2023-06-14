@@ -53,10 +53,9 @@ struct setting {
 ### Analog Input Width
 |Value (2bit)|Analog Input Data Width|
 |-|-|
-|0|0 (unspecified)|
+|0|0 (unspecified == 8-bits)|
 |1|16-bits|
-|2|8-bits|
-|3|(reserved)|
+|2-3|(reserved)|
 
 ### Rotary Input \#
 |Value (3bit)|Rotary Input Count(s)|
