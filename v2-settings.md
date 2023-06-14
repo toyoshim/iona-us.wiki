@@ -55,6 +55,7 @@ struct setting {
 |-|-|
 |0|0 (unspecified)|
 |1|16-bits|
+|2|8-bits|
 |2-3|(reserved)|
 
 ### Rotary Input \#
