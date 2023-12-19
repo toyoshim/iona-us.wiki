@@ -201,9 +201,9 @@ Multiple bits can be assigned.
 | Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
 +-------------+-----+-----+-----+-----+-----+-----+-----+-----+
 |     +0 (1P) |Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
-|     +1 (1P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
+|     +1 (1P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|Btn 9|Btn10|
 |     +2 (2P) |Start|Srvc |Up   |Down |Left |Right|Btn 1|Btn 2|
-|     +3 (2P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|  -  |  -  |
+|     +3 (2P) |Btn 3|Btn 4|Btn 5|Btn 6|Btn 7|Btn 8|Btn 9|Btn10|
 +-------------+-----+-----+-----+-----+-----+-----+-----+-----+
 ```
 
