@@ -10,8 +10,8 @@
 | Button 8    | B      | R2     | RT    | Start    | R2     | L2         |
 | Button 9    | Trig.  | Share  | BACK  | -        | Share  | SELECT     |
 | Button 10   | -      | Option | START | -        | Option | START      |
-| Button 11   | -      | L3     | L3    | -        | L3     | R3         |
-| Button 12   | -      | R3     | R3    | -        | R3     | L3         |
+| Button 11   | -      | L3     | L3    | -        | L3     | R3 / +     |
+| Button 12   | -      | R3     | R3    | -        | R3     | L3 / -     |
 | Analog 0    | X      | LX     | LX    | X        | Wheel  | Wheel      |
 | Analog 1    | Y      | LY     | LY    | Y        | Brake  | Gas+Brake  |
 | Analog 2    | AX     | RX     | RX    | -        | Gas    | Gas        |
