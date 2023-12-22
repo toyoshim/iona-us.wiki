@@ -237,6 +237,10 @@ struct rapid_fire {
 ### Sequence
 Sequence No. 0 is mapped to a special sequence, no rapid fire.
 Other sequence from No. 1 to No. 7 are defined in the following struct.
+No. 8 and No. 9 are assigned to a special use, shift gear simulation, gear up and down.
+It internally increase or decrease the shift gear number, and output dedicated button combinations to simulate shift gear output.
+Currently the output is optimized for Wangan Midnight, but will be updated per requests.
+
 ```
 +-------------+-----+-----+-----+-----+-----+-----+-----+-----+
 | Byte Offset |  7  |  6  |  5  |  4  |  3  |  2  |  1  |  0  |
