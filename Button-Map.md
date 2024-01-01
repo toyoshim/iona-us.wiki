@@ -6,7 +6,7 @@
 | Button 4    | B2     | △      | Y     | D        | △      | △          | Y                    |
 | Button 5    | C1     | L1     | LB    | E1       | L1     | R1         | Paddle L             |
 | Button 6    | C2     | R1     | RB    | E2       | R1     | L1         | Paddle R             |
-| Button 7    | A      | L2     | LT    | Select   | L2     | R2         | ZL / Brake           |
+| Button 7    | A      | L2     | LT    | Select   | L2     | R2         | ZL / Brake / Item    |
 | Button 8    | B      | R2     | RT    | Start    | R2     | L2         | ZR / Gas             |
 | Button 9    | Trig.  | Share  | BACK  |          | Share  | SELECT     | -                    |
 | Button 10   |        | Option | START |          | Option | START      | +                    |
